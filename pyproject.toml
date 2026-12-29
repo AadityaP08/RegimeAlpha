@@ -1,0 +1,22 @@
+[project]
+name = "regime-alpha"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = [
+    "packages/quant_core",
+    "services/pipelines",
+    "services/mcp_server",
+    "services/api",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
